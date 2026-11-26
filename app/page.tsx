@@ -1,4 +1,4 @@
-import { BookOpen, CalendarDays, Clock, Download, ExternalLink, FileText, GraduationCap, Layers, Mail, PenLine, PencilRuler, Presentation, Tag, Target, Users } from "lucide-react";
+import { BookOpen, CalendarDays, Clock, Download, ExternalLink, FileText, FolderOpen, GraduationCap, Layers, Mail, PenLine, PencilRuler, Presentation, Tag, Target, Users } from "lucide-react";
 import { SiteNav } from "@/components/site-nav";
 
 const links = {
@@ -78,6 +78,13 @@ const examSolutions: Record<number, { label: string; url: string }[]> = {
     { label: "Solución Tema A", url: "https://drive.google.com/file/d/113g3GKrXKvdbs8YUin7-8N_U5_d_me26/view?usp=sharing" },
     { label: "Solución Tema B", url: "https://drive.google.com/file/d/1c_3hPzgPGhZKWTFG4wn3j3cGDlpZ4g5D/view?usp=sharing" },
   ],
+};
+
+// Material del Parcial 2: formulario para subir la solución y carpetas de cada tema.
+const exam2Links = {
+  upload: "https://forms.gle/yPDWfcdMNf3nGGDRA",
+  themeA: "https://drive.google.com/drive/folders/1blz5woVmBnOir0OpQIkicv0EK_DhCcTF",
+  themeB: "https://drive.google.com/drive/folders/1v7gJ4h6vFjWfBNeKuEOwH5e16OBeZLJd",
 };
 
 const milestones = [
@@ -290,6 +297,13 @@ export default function Home() {
                             {examSolutions[c.n].map((sol) => (
                               <a key={sol.url} className="slides-link diagram-link" href={sol.url} target="_blank" rel="noreferrer"><Presentation /> {sol.label} <ExternalLink /></a>
                             ))}
+                          </div>
+                        )}
+                        {c.n === 11 && (
+                          <div className="diagram-links">
+                            <a className="slides-link diagram-link" href={exam2Links.upload} target="_blank" rel="noreferrer"><ExternalLink /> Subir solución</a>
+                            <a className="slides-link diagram-link" href={exam2Links.themeA} target="_blank" rel="noreferrer"><FolderOpen /> Tema A <ExternalLink /></a>
+                            <a className="slides-link diagram-link" href={exam2Links.themeB} target="_blank" rel="noreferrer"><FolderOpen /> Tema B <ExternalLink /></a>
                           </div>
                         )}
                       </td>
