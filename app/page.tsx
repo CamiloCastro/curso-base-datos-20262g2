@@ -72,11 +72,15 @@ const examsAfterChapter: Record<number, string> = {
   11: "Parcial 2 · 20 % — 24 de noviembre — álgebra relacional y SQL completo",
 };
 
-// Soluciones del Parcial 1 (se muestran junto al parcial en la tabla).
+// Soluciones de los parciales (se muestran junto al parcial en la tabla).
 const examSolutions: Record<number, { label: string; url: string }[]> = {
   6: [
     { label: "Solución Tema A", url: "https://drive.google.com/file/d/113g3GKrXKvdbs8YUin7-8N_U5_d_me26/view?usp=sharing" },
     { label: "Solución Tema B", url: "https://drive.google.com/file/d/1c_3hPzgPGhZKWTFG4wn3j3cGDlpZ4g5D/view?usp=sharing" },
+  ],
+  11: [
+    { label: "Solución práctica Tema A (SQL)", url: "https://drive.google.com/file/d/1kvnt-_2PXvZrLlYGlugIE6Ubj-pw9CfQ/view?usp=sharing" },
+    { label: "Solución práctica Tema B (SQL)", url: "https://drive.google.com/file/d/1avmxMVCQciDpIZE258I9fdWn5JjYHd_H/view?usp=sharing" },
   ],
 };
 
