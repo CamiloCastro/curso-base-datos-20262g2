@@ -60,7 +60,7 @@ const chapters: { n: number; sessions: number; topic: string; detail: string; sl
   ] },
   { n: 11, sessions: 2, topic: "SQL IV: DCL y vistas", detail: "GRANT y REVOKE · control de acceso · creación y uso de vistas · seguridad a través de vistas.", slides: "https://drive.google.com/file/d/12UhLlWz6hqMHeEbkc2n56M-tmMgDe1gD/view?usp=sharing" },
   { n: 12, sessions: 2, topic: "Programación en bases de datos", detail: "Variables y estructuras de control · funciones y procedimientos almacenados · triggers · índices.", slides: "https://drive.google.com/file/d/1ymQKRZodK_Di7JWDR3yBrTE0LwwIjY-3/view?usp=sharing" },
-  { n: 13, sessions: 1, topic: "Integración de aplicaciones", detail: "Conexión a bases de datos desde aplicaciones web · ODBC · JDBC · conector de Python." },
+  { n: 13, sessions: 1, topic: "Integración de aplicaciones", detail: "Conexión a bases de datos desde aplicaciones web · ODBC · JDBC · conector de Python.", slides: "https://colab.research.google.com/drive/15fVLZgoV4AdM612vy53Zhd-XFJrflvWf" },
   { n: 14, sessions: 1, topic: "NoSQL y MongoDB", detail: "Modelos NoSQL · documentos y colecciones · operaciones básicas en MongoDB · comparación con el modelo relacional." },
 ];
 
