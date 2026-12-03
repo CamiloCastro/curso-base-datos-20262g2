@@ -24,7 +24,7 @@ const evaluation = [
   { name: "Parcial 2", note: "24 de noviembre.", weight: 20 },
   { name: "Proyecto — Entrega 1", note: "Modelo ER, esquema relacional y normalización.", weight: 15 },
   { name: "Proyecto — Entrega 2", note: "Implementación SQL: creación, datos, modificaciones y consultas.", weight: 15 },
-  { name: "Proyecto — Entrega 3 y sustentación", note: "Aplicación en Colab, roles, triggers y sustentación.", weight: 20 },
+  { name: "Proyecto — Entrega 3 y sustentación", note: "Aplicación en Colab, procedimientos, roles, triggers y sustentación.", weight: 20 },
   { name: "Quices y talleres de clase", note: "Actividades desarrolladas durante las sesiones.", weight: 10 },
 ];
 
@@ -128,13 +128,14 @@ const deliverables = [
   },
   {
     n: 3,
-    content: "Aplicación en Google Colab conectada a la base de datos, roles, triggers y sustentación.",
+    content: "Aplicación en Google Colab conectada a la base de datos, procedimientos, roles, triggers y sustentación.",
     deadline: "15 de diciembre, antes de la clase",
     weight: "20 %",
     details: [
       "Cuaderno de Colab con formularios de ipywidgets que consultan la base de datos del proyecto.",
-      "03_roles.sql: 3 roles con privilegios distintos y un usuario por rol.",
+      "03_procedimientos.sql: 3 procedimientos almacenados o funciones, llamados desde el Colab.",
       "04_triggers.sql: 3 triggers con reglas del problema.",
+      "05_roles.sql: 3 roles con privilegios distintos y un usuario por rol.",
       "Presentación de 10 minutos en PDF, con demostración en vivo del Colab.",
       "Todo en un único archivo TerceraEntregaG#.zip, donde G# es el número del grupo.",
     ],
