@@ -12,6 +12,7 @@ const links = {
   delivery2Instructions: "https://drive.google.com/file/d/1Gzsir7gL-SGKabXU8bj4U4Zp2J9pB6Ph/view?usp=sharing",
   delivery2Upload: "https://forms.gle/u3RVKZtSsHh8P7Lv7",
   delivery2Grades: "https://drive.google.com/drive/folders/17mRmPACeRdPdJ3zw3G41wdJ83OOygENp?usp=drive_link",
+  delivery3Instructions: "https://drive.google.com/file/d/1L1a52FJ9cv7XKPKuMF-Q_2e4vAh47U9T/view?usp=sharing",
 };
 
 // Dirección del sitio publicado en GitHub Pages.
@@ -23,7 +24,7 @@ const evaluation = [
   { name: "Parcial 2", note: "24 de noviembre.", weight: 20 },
   { name: "Proyecto — Entrega 1", note: "Modelo ER, esquema relacional y normalización.", weight: 15 },
   { name: "Proyecto — Entrega 2", note: "Implementación SQL: creación, datos, modificaciones y consultas.", weight: 15 },
-  { name: "Proyecto — Entrega 3 y sustentación", note: "Aplicación, documentación y presentación final.", weight: 20 },
+  { name: "Proyecto — Entrega 3 y sustentación", note: "Aplicación en Colab, roles, triggers y sustentación.", weight: 20 },
   { name: "Quices y talleres de clase", note: "Actividades desarrolladas durante las sesiones.", weight: 10 },
 ];
 
@@ -127,14 +128,15 @@ const deliverables = [
   },
   {
     n: 3,
-    content: "Aplicación conectada a la base de datos, documentación y sustentación.",
-    deadline: "Por definir",
+    content: "Aplicación en Google Colab conectada a la base de datos, roles, triggers y sustentación.",
+    deadline: "15 de diciembre, antes de la clase",
     weight: "20 %",
     details: [
-      "Aplicación funcional que se conecte a la base de datos.",
-      "Documentación técnica del diseño e implementación.",
-      "Manual de usuario o instructivo de despliegue.",
-      "Sustentación oral del proyecto en la última sesión.",
+      "Cuaderno de Colab con formularios de ipywidgets que consultan la base de datos del proyecto.",
+      "03_roles.sql: 3 roles con privilegios distintos y un usuario por rol.",
+      "04_triggers.sql: 3 triggers con reglas del problema.",
+      "Presentación de 10 minutos en PDF, con demostración en vivo del Colab.",
+      "Todo en un único archivo TerceraEntregaG#.zip, donde G# es el número del grupo.",
     ],
   },
 ];
@@ -247,6 +249,11 @@ export default function Home() {
                         <a className="slides-link diagram-link" href={links.delivery2Instructions} target="_blank" rel="noreferrer"><FileText /> Instrucciones — Entrega 2 <Download /></a>
                         <a className="slides-link diagram-link" href={links.delivery2Upload} target="_blank" rel="noreferrer"><ExternalLink /> Subir entrega 2</a>
                         <a className="slides-link diagram-link" href={links.delivery2Grades} target="_blank" rel="noreferrer"><GraduationCap /> Notas — Entrega 2</a>
+                      </div>
+                    )}
+                    {d.n === 3 && (
+                      <div className="diagram-links stacked">
+                        <a className="slides-link diagram-link" href={links.delivery3Instructions} target="_blank" rel="noreferrer"><FileText /> Instrucciones — Entrega 3 <Download /></a>
                       </div>
                     )}
                   </td>
