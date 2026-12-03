@@ -13,6 +13,7 @@ const links = {
   delivery2Upload: "https://forms.gle/u3RVKZtSsHh8P7Lv7",
   delivery2Grades: "https://drive.google.com/drive/folders/17mRmPACeRdPdJ3zw3G41wdJ83OOygENp?usp=drive_link",
   delivery3Instructions: "https://drive.google.com/file/d/1L1a52FJ9cv7XKPKuMF-Q_2e4vAh47U9T/view?usp=sharing",
+  delivery3Upload: "https://forms.gle/nhVHnwVpK2S9GBsF7",
 };
 
 // Dirección del sitio publicado en GitHub Pages.
@@ -255,6 +256,7 @@ export default function Home() {
                     {d.n === 3 && (
                       <div className="diagram-links stacked">
                         <a className="slides-link diagram-link" href={links.delivery3Instructions} target="_blank" rel="noreferrer"><FileText /> Instrucciones — Entrega 3 <Download /></a>
+                        <a className="slides-link diagram-link" href={links.delivery3Upload} target="_blank" rel="noreferrer"><ExternalLink /> Subir entrega 3</a>
                       </div>
                     )}
                   </td>
